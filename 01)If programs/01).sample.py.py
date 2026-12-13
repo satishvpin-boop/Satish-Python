@@ -1,7 +1,7 @@
 A = 10
 
 if A > 5 :
-    print ("A value is greater orequal to  5")
+    print ("A value is greater or equal to  5")
     
 a= 20
 if a>10 :

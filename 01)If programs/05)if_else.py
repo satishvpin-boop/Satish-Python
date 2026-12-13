@@ -1,15 +1,15 @@
-my_marks = int (input("\nEnter your marks : " ))
+#If  condition program with  "List" and "in" membership operator
 
-eligible_marks =  70
+nsr_list = [10,20,30,40,50]
 
-if  my_marks >= eligible_marks :
+val=int(input("\nEnter a value to search  in the List  :"))
 
-    print("\nYou are eligible for admission in NSR")
-    print("congratulations!")
+if val in  nsr_list :
+
+    print (val,"is present in the list")
 
 else :
 
-    print("\nYou are not eligible for admission in NSR")
-    print("Better luck  next time")
+    print(val,"is not present in the List")
 
     

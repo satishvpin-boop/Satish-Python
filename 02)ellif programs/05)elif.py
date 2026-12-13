@@ -1,4 +1,4 @@
-#Business requirement : ADTDC courier service companywants to findout the shipping cost  based on the
+#Business requirement : ADTDC courier service company wants to findout the shipping cost  based on the
 #destination of the package and its weight .
 
 destination = input("\nEnter the destination:")

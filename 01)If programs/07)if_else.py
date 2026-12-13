@@ -1,17 +1,21 @@
+# Discount on purchase order amount
 
-tot_items  =  int(input("\nEnter how many items are in yourshopping cart : "))
+purchase_amt = float(input("\nEnter your purchase amount:"))
 
-#How many items to Buy for  the Promotion
-promotion_items = 5
-voucher_amount = 1500
+qual_disc_amt = 1000
 
-if tot_items  >=  promotion_items :
+if purchase_amt >= qual_disc_amt :
 
-        print("\ncongratulations !,you are qualified for the promotion.")
-        print("As a special offer,you will receive a voucher valueof Rs.",voucher_amount)
+    discount = purchase_amt * 0.1
+    Final_amount = purchase_amt - discount
+
+    print("\nCongratulations! you have got 10% discount on your purchase")
+    print("Your purchase amount is :", purchase_amt)
+    print("Discount amount is :",discount)
+    print("Final Amount is :",Final_amount)
 
 else :
+    print("\nSorry you  are not eligible for discount")
+    print("your final order amount is :", purchase_amt)
 
-       print ("\nSorry , you  need atleast 5 items to qualify for the promotion .")
-       print("Consider adding more items  to your shopping cart to receive special offers")
-       
+    
