@@ -1,0 +1,999 @@
+Product,Price,Payment_Type,Country
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Australia
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Israel
+TV,1200,Visa,France
+TV,1200,Diners,United States
+TV,1200,Amex,Netherlands
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Diners,Ireland
+TV,1200,Visa,Canada
+TV,1200,Diners,India
+Laptop,3600,Visa,United Kingdom
+TV,1200,Diners,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,Ireland
+TV,1200,Mastercard,South Africa
+TV,1200,Visa,United States
+TV,1200,Mastercard,Finland
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Switzerland
+TV,1200,Diners,United States
+TV,1200,Mastercard,Netherlands
+TV,1200,Amex,United States
+Laptop,3600,Visa,Australia
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Amex,United States
+Laptop,3600,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Denmark
+Laptop,3600,Visa,United States
+TV,1200,Amex,United States
+Laptop,3600,Visa,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,Denmark
+TV,1200,Amex,United States
+TV,1200,Diners,Ireland
+TV,1200,Visa,United States
+TV,1200,Mastercard,Australia
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Australia
+TV,1200,Visa,Belgium
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+Laptop,3600,Diners,Canada
+TV,1200,Mastercard,Sweden
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United Kingdom
+Laptop,3600,Mastercard,Switzerland
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,Canada
+TV,1200,Diners,United States
+TV,1200,Mastercard,Switzerland
+TV,1200,Visa,Canada
+TV,1200,Visa,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,Luxembourg
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Italy
+TV,1200,Visa,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,Canada
+Laptop,3600,Mastercard,United States
+Laptop,3600,Mastercard,Germany
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,Denmark
+TV,1200,Mastercard,United States
+TV,1200,Visa,Moldova
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Amex,Spain
+TV,1200,Mastercard,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,United Arab Emirates
+TV,1200,Visa,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,United States
+TV,1200,Visa,Bahrain
+TV,1200,Visa,France
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,Netherlands
+TV,1200,Visa,Canada
+TV,1200,Visa,Canada
+TV,1200,Diners,Germany
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Amex,United States
+TV,1200,Visa,Australia
+TV,2100,Mastercard,United States
+TV,1200,Mastercard,Canada
+TV,1200,Amex,Belgium
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Turkey
+TV,1200,Visa,South Africa
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United Kingdom
+TV,1200,Diners,Netherlands
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,Netherlands
+TV,1200,Visa,United States
+TV,1200,Diners,Ireland
+TV,1200,Mastercard,Denmark
+TV,1200,Visa,Switzerland
+TV,1200,Mastercard,Germany
+TV,1200,Mastercard,United States
+TV,1200,Amex,Kuwait
+TV,1200,Visa,United States
+Laptop,3600,Visa,United Kingdom
+TV,1200,Visa,United Kingdom
+Mobile,7500,Mastercard,Ireland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Diners,Canada
+Laptop,3600,Visa,United States
+Laptop,3600,Visa,United States
+Laptop,3600,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,Canada
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Netherlands
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,Turkey
+TV,1200,Amex,United States
+TV,1200,Diners,Canada
+Laptop,3600,Visa,Germany
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+Laptop,3600,Visa,Switzerland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,Australia
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+Mobile,7500,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,France
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Germany
+TV,1200,Mastercard,United States
+TV,1200,Visa,Australia
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Amex,United States
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,Australia
+Mobile,7500,Visa,United States
+TV,1200,Visa,Australia
+TV,1200,Amex,United States
+Laptop,3600,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,United States
+TV,1200,Mastercard,Australia
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,Australia
+TV,1200,Visa,Netherlands
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,Sweden
+Laptop,3600,Visa,Malta
+Laptop,3600,Amex,Germany
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Norway
+Laptop,3600,Diners,Ireland
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,Netherlands
+TV,1200,Visa,Germany
+Mobile,7500,Visa,France
+TV,1200,Amex,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Diners,Hungary
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Austria
+TV,1200,Mastercard,Italy
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,United Kingdom
+TV,1200,Diners,France
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,United Kingdom
+TV,1200,Visa,Norway
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,Ireland
+TV,1200,Visa,United Kingdom
+Laptop,3600,Mastercard,Netherlands
+TV,1200,Mastercard,United States
+TV,1200,Diners,United Kingdom
+TV,1200,Mastercard,Denmark
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United States
+Laptop,3600,Mastercard,Germany
+TV,1200,Amex,France
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,Austria
+TV,1200,Mastercard,Austria
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Visa,Denmark
+TV,1200,Mastercard,United States
+Laptop,3600,Mastercard,France
+Laptop,3600,Visa,United States
+TV,1200,Mastercard,Ireland
+TV,1200,Amex,France
+TV,800,Amex,United States
+TV,1200,Mastercard,Canada
+TV,1200,Visa,United States
+TV,1200,Amex,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Visa,Canada
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Canada
+TV,1200,Visa,United States
+TV,1200,Amex,India
+TV,1200,Visa,France
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Germany
+Laptop,3600,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,France
+Laptop,3600,Visa,United States
+TV,1200,Diners,Jersey
+TV,1200,Visa,United States
+TV,1200,Mastercard,Canada
+TV,1200,Diners,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,Malaysia
+TV,1200,Mastercard,Australia
+TV,1200,Visa,Australia
+TV,1200,Mastercard,United States
+TV,1200,Diners,United Kingdom
+TV,1200,Diners,Ireland
+TV,1200,Mastercard,South Africa
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Amex,Spain
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,Iceland
+Laptop,3600,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Sweden
+TV,1200,Mastercard,Norway
+TV,1200,Visa,United Kingdom
+Laptop,3600,Visa,United States
+TV,1200,Mastercard,Germany
+TV,1200,Mastercard,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Mastercard,France
+TV,1200,Mastercard,Canada
+TV,1200,Amex,United States
+TV,1200,Mastercard,Ireland
+Laptop,3600,Visa,France
+TV,1200,Mastercard,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Denmark
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,Germany
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,South Korea
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,Switzerland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,United Arab Emirates
+TV,1200,Mastercard,Sweden
+TV,1200,Mastercard,United States
+TV,1250,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,United States
+TV,1200,Mastercard,Australia
+TV,1200,Mastercard,Brazil
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+Laptop,3600,Mastercard,Switzerland
+Laptop,3600,Mastercard,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,United States
+TV,1200,Visa,New Zealand
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,United States
+TV,1200,Diners,Norway
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Arab Emirates
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Mastercard,Netherlands
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,New Zealand
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Norway
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Ireland
+Laptop,3600,Amex,Switzerland
+TV,1200,Visa,Belgium
+Mobile,7500,Mastercard,Brazil
+TV,1200,Amex,Sweden
+TV,1200,Visa,United States
+TV,1200,Visa,Australia
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,Spain
+TV,1200,Diners,United Kingdom
+Laptop,3600,Amex,Russia
+TV,1200,Mastercard,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Visa,United States
+TV,1200,Diners,Ireland
+TV,1200,Amex,United States
+Laptop,3600,Amex,Canada
+TV,1200,Amex,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Amex,Canada
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,250,Visa,United States
+Laptop,3600,Visa,United States
+Laptop,3600,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Amex,United States
+TV,1200,Diners,France
+TV,1200,Visa,Monaco
+TV,1200,Visa,Monaco
+TV,1200,Mastercard,United States
+TV,1200,Diners,United Kingdom
+TV,1200,Amex,United States
+TV,1800,Amex,United States
+TV,1200,Amex,United States
+Mobile,7500,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,France
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,Hong Kong
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,Switzerland
+Mobile,7500,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,United Kingdom
+TV,1200,Visa,Germany
+Mobile,7500,Visa,South Africa
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Denmark
+TV,1200,Diners,United States
+TV,1200,Mastercard,Switzerland
+Laptop,3600,Amex,Canada
+TV,1200,Mastercard,United States
+TV,1200,Diners,Canada
+TV,1200,Amex,Switzerland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+Laptop,3600,Mastercard,Thailand
+TV,1200,Visa,United States
+TV,1200,Visa,Australia
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Austria
+TV,1200,Visa,Ireland
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,Bulgaria
+TV,1200,Mastercard,Latvia
+Laptop,3600,Visa,Switzerland
+TV,1200,Visa,France
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Mastercard,Germany
+TV,1200,Diners,United States
+TV,1200,Visa,Spain
+TV,1200,Visa,Ireland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Mobile,7500,Visa,United States
+TV,1200,Amex,United States
+Laptop,3600,Visa,Australia
+TV,1200,Amex,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,Hungary
+TV,1200,Visa,Denmark
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Visa,Denmark
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,13000,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,Australia
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,United Arab Emirates
+Laptop,3600,Visa,United Arab Emirates
+Laptop,3600,Visa,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Visa,Poland
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Sweden
+Laptop,3600,Visa,Belgium
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+Laptop,3600,Visa,France
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Denmark
+Laptop,3600,Visa,United Kingdom
+TV,1200,Visa,Philippines
+Laptop,3600,Mastercard,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Amex,United States
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Amex,United States
+Laptop,3600,Visa,Canada
+TV,1200,Visa,United Kingdom
+Laptop,3600,Amex,Italy
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,Canada
+TV,1200,Visa,Australia
+TV,1200,Mastercard,Spain
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,Australia
+TV,1200,Amex,Argentina
+Laptop,3600,Visa,United States
+TV,1200,Visa,Norway
+TV,1200,Visa,France
+TV,1200,Mastercard,Spain
+TV,1200,Visa,Germany
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+Laptop,3600,Mastercard,Canada
+TV,1200,Visa,Denmark
+TV,1200,Visa,United Kingdom
+Laptop,3600,Amex,United States
+Laptop,3600,Visa,Italy
+Laptop,3600,Mastercard,Switzerland
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,New Zealand
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Mastercard,United Kingdom
+TV,1200,Mastercard,Canada
+TV,1200,Diners,France
+TV,1200,Visa,United States
+TV,1200,Visa,Germany
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,Switzerland
+TV,1200,Visa,Australia
+TV,1200,Mastercard,Switzerland
+TV,1200,Diners,Australia
+TV,1200,Mastercard,Austria
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,United States
+Laptop,3600,Mastercard,United States
+TV,1200,Amex,Canada
+TV,1200,Visa,Australia
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+Laptop,3600,Diners,United States
+TV,1200,Diners,Canada
+TV,1200,Visa,Canada
+TV,1200,Mastercard,Denmark
+TV,1200,Mastercard,Italy
+TV,1200,Visa,Australia
+TV,1200,Amex,United States
+TV,1200,Mastercard,Switzerland
+Laptop,3600,Amex,Spain
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,Switzerland
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Netherlands
+TV,1200,Visa,United States
+TV,1200,Mastercard,Australia
+TV,1200,Visa,The Bahamas
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,France
+TV,1200,Amex,Netherlands
+TV,1200,Visa,Australia
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Belgium
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,Canada
+TV,1200,Amex,United States
+TV,1200,Visa,Ireland
+TV,1200,Diners,United Kingdom
+TV,1200,Mastercard,United States
+TV,1200,Visa,Australia
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,New Zealand
+TV,1200,Amex,United States
+TV,1200,Diners,Norway
+TV,1200,Visa,Japan
+Laptop,3600,Visa,Germany
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,Germany
+TV,1200,Visa,France
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+TV,1200,Amex,Sweden
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Sweden
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Switzerland
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,Australia
+TV,1200,Visa,The Bahamas
+TV,1200,Visa,Canada
+TV,1200,Visa,Germany
+TV,1200,Mastercard,Australia
+TV,1200,Visa,Switzerland
+TV,1200,Mastercard,Netherlands
+TV,1200,Visa,United States
+Laptop,3600,Visa,United Kingdom
+Laptop,3600,Visa,Netherlands
+TV,1200,Visa,Switzerland
+TV,1200,Visa,Sweden
+TV,1200,Diners,Germany
+Laptop,3600,Mastercard,United Kingdom
+Laptop,3600,Visa,United States
+TV,1200,Diners,Canada
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+Laptop,3600,Mastercard,Italy
+TV,1200,Visa,Denmark
+TV,1200,Amex,Germany
+TV,1200,Visa,Italy
+TV,1200,Mastercard,Ireland
+TV,1200,Visa,France
+TV,1200,Diners,Switzerland
+TV,1200,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Amex,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Sweden
+TV,1200,Visa,United States
+TV,1200,Visa,Germany
+Laptop,3600,Mastercard,Netherlands
+TV,1200,Visa,United States
+TV,1200,Visa,Spain
+TV,1200,Amex,Australia
+TV,1200,Visa,Turkey
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,Netherlands
+TV,1200,Visa,United States
+Laptop,3600,Visa,Switzerland
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Canada
+Laptop,3600,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Visa,Brazil
+TV,1200,Visa,Canada
+TV,1200,Mastercard,Germany
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Amex,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Visa,Ireland
+TV,1200,Diners,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+Laptop,3600,Mastercard,Australia
+TV,1200,Mastercard,Germany
+TV,1200,Mastercard,Switzerland
+TV,1200,Visa,Turkey
+TV,1200,Visa,France
+TV,1200,Diners,Germany
+TV,1200,Amex,Belgium
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Visa,France
+Laptop,3600,Amex,Sweden
+TV,1200,Visa,Canada
+TV,1200,Visa,France
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Australia
+TV,1200,Visa,Australia
+TV,1200,Visa,France
+TV,1200,Visa,Czech Republic
+TV,1200,Visa,Germany
+Laptop,3600,Amex,United States
+Laptop,3600,Visa,Sweden
+TV,1200,Visa,Switzerland
+Laptop,3600,Mastercard,Switzerland
+TV,1200,Amex,United States
+Laptop,3600,Visa,Czech Republic
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Ireland
+TV,1200,Visa,Ireland
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Cayman Isls
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,United Kingdom
+TV,1200,Mastercard,Netherlands
+Mobile,7500,Mastercard,Netherlands
+TV,1200,Mastercard,Ireland
+TV,1200,Visa,Ukraine
+TV,1200,Visa,Italy
+TV,1200,Visa,United States
+TV,1200,Visa,Canada
+Laptop,3600,Visa,Switzerland
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Italy
+TV,1200,Diners,Canada
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+Laptop,3600,Mastercard,Canada
+Laptop,3600,Mastercard,United States
+TV,1200,Amex,United States
+Laptop,3600,Visa,Norway
+TV,1200,Mastercard,United Kingdom
+TV,1200,Amex,United States
+TV,1200,Visa,Italy
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Philippines
+TV,1200,Mastercard,Belgium
+TV,1200,Amex,United States
+TV,1200,Visa,Turkey
+Laptop,3600,Visa,Netherlands
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Mastercard,United Kingdom
+Laptop,3600,Visa,Switzerland
+TV,1200,Amex,United Kingdom
+TV,1200,Visa,Denmark
+TV,1200,Visa,Hungary
+TV,1200,Amex,United Kingdom
+TV,1200,Diners,Dominican Republic
+TV,1200,Visa,United States
+TV,1200,Mastercard,Brazil
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Mastercard,United States
+TV,1200,Diners,France
+TV,1200,Visa,China
+TV,1200,Mastercard,Netherlands
+TV,1200,Mastercard,Switzerland
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United Arab Emirates
+Laptop,3600,Visa,Switzerland
+Laptop,3600,Mastercard,Canada
+TV,1200,Visa,United States
+Laptop,3600,Visa,Ireland
+TV,1200,Mastercard,Ireland
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Visa,Canada
+TV,1200,Amex,United States
+TV,1200,Visa,Thailand
+TV,1200,Visa,Greece
+TV,1200,Visa,Switzerland
+TV,1200,Mastercard,United Kingdom
+TV,1200,Visa,Switzerland
+TV,1200,Visa,United Kingdom
+Laptop,3600,Amex,France
+Laptop,3600,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Belgium
+TV,1200,Mastercard,United States
+TV,1200,Amex,Brazil
+TV,1200,Amex,United Kingdom
+TV,1200,Mastercard,Canada
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,Italy
+TV,1200,Visa,Australia
+Laptop,3600,Mastercard,United States
+TV,1200,Diners,Canada
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Norway
+Laptop,3600,Mastercard,Switzerland
+TV,1200,Visa,United States
+TV,1200,Mastercard,Netherlands
+Laptop,3600,Visa,Switzerland
+TV,1200,Diners,Costa Rica
+TV,1200,Visa,Spain
+TV,1200,Mastercard,United States
+TV,1200,Amex,Switzerland
+TV,1200,Visa,United Kingdom
+TV,1200,Amex,United States
+TV,1200,Mastercard,Spain
+TV,1200,Visa,Norway
+TV,1200,Visa,Italy
+TV,1200,Visa,Switzerland
+Mobile,7500,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,Canada
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,Ireland
+TV,1200,Visa,Poland
+TV,1200,Visa,Bermuda
+Laptop,3600,Visa,Canada
+TV,1200,Mastercard,United States
+TV,1200,Amex,Japan
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,South Africa
+Laptop,3600,Diners,United States
+TV,1200,Visa,Norway
+TV,1200,Diners,Ireland
+TV,1200,Visa,United States
+Laptop,3600,Amex,United States
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+Mobile,7500,Diners,Italy
+Mobile,7500,Diners,Italy
+TV,1200,Diners,Italy
+TV,1200,Amex,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,Ireland
+Laptop,3600,Mastercard,Canada
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+Laptop,3600,Visa,United States
+Laptop,3600,Mastercard,Canada
+TV,1200,Mastercard,Sweden
+Laptop,3600,Visa,Canada
+TV,1200,Visa,Spain
+Laptop,3600,Amex,United States
+TV,1200,Mastercard,United States
+TV,1200,Visa,New Zealand
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,United States
+TV,1200,Diners,United States
+Laptop,3600,Mastercard,Netherlands
+TV,1200,Visa,Ireland
+Laptop,3600,Mastercard,Austria
+TV,1200,Visa,Ireland
+Laptop,3600,Mastercard,United States
+Mobile,7500,Visa,United States
+Laptop,3600,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Diners,United States
+TV,1200,Visa,United States
+Laptop,3600,Diners,Australia
+TV,1200,Mastercard,United States
+TV,1200,Visa,United States
+TV,1200,Visa,Czech Republic
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,United Kingdom
+TV,1200,Mastercard,Romania
+TV,1200,Visa,Malta
+TV,1200,Diners,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,Turkey
+TV,1200,Mastercard,United States
+TV,1200,Visa,United Kingdom
+TV,1200,Visa,New Zealand
+TV,1200,Mastercard,Australia
+TV,1200,Visa,Guatemala
+TV,1200,Visa,Spain
+TV,1200,Visa,United States
+TV,1200,Mastercard,United States
+Laptop,3600,Mastercard,Australia
+Laptop,3600,Mastercard,Australia
+TV,1200,Mastercard,Finland
+TV,1200,Visa,Austria
+TV,1200,Mastercard,Switzerland
+Laptop,3600,Diners,United Kingdom
+TV,1200,Visa,United Kingdom
+Laptop,3600,Visa,Mauritius
+Mobile,7500,Amex,United States
+TV,1200,Diners,United Kingdom
+TV,1200,Visa,United States
