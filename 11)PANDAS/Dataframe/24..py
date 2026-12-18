@@ -1,5 +1,5 @@
 '''
-compare two  excel  files and find uniquerows (avoid duplicates)
+compare two  excel  files and find unique rows (avoid duplicates)
 across both files and write those unique rows into  a new excel file.
 '''
 
